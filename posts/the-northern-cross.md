@@ -2,8 +2,7 @@
 title: "the northern cross"
 date: "2026-12-03"
 type: "poetry"
-excerpt: "Daddy issues much?"
-pullquote: "Come, let's search the skies of Accra For the northern cross."
+excerpt: "Daddy Issues"
 ---
 
 
